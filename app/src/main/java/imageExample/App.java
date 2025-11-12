@@ -3,7 +3,7 @@
  */
 package imageExample;
 
-import views.CardsDisplay;
+import imageExample.views.CardsDisplay;
 
 public class App {
     public static void main(String[] args) {

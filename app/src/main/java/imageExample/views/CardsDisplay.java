@@ -1,4 +1,4 @@
-package views;
+package imageExample.views;
 
 import java.io.File;
 
